@@ -17,6 +17,4 @@ leadership that strengthens Node.js' role as critical infrastructure.
 ## Team
 
 * [Rafael Gonzaga](https://github.com/RafaelGSS) - NodeSource Security Engineering Champion / Node.js Security lead
-
-
-
+* [Antoine du Hamel](https://github.com/aduh95) - Software Engineer at Platformatic / Acting Node.js Security lead
