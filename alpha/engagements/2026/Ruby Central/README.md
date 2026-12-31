@@ -19,6 +19,7 @@ Our engagement with Alpha-Omega focuses on improving security in the Ruby ecosys
 * [September 2026](2026-09.md)
 * [October 2026](2026-10.md)
 * [November 2026](2026-11.md)
+* [December 2026](2026-12.md)
 
 ## Primary Contacts
 
